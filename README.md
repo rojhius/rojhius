@@ -8,5 +8,5 @@
 
 ### Puedes encontrarme en:
 
-- [Mi página web](https://jordiespel.es/)
+- [Mi página web](https://jordiespel.com/)
 - [LinkedIn](https://linkedin.com/in/jordi-espel-costa/)
